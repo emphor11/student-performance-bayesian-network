@@ -1,0 +1,7 @@
+pgmpy
+pandas
+numpy
+matplotlib
+networkx
+scikit-learn
+jupyter
